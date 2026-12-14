@@ -1,0 +1,6 @@
+*.physbank
+*respaldo*.json
+PhysBank-*.json
+*.xlsx
+*.csv
+.DS_Store
